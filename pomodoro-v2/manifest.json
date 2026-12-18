@@ -1,0 +1,14 @@
+{
+  "name": "Brasa — Pomodoro pixel art",
+  "short_name": "Brasa",
+  "description": "Um Pomodoro pixel art para focar no que importa.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17100d",
+  "theme_color": "#17100d",
+  "icons": [
+    { "src": "./icons/pomodoro.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
